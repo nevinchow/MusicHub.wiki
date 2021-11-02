@@ -1,4 +1,3 @@
-MVP List 
 Spotify Clone 
 
 ## 1. Song CRUD 
