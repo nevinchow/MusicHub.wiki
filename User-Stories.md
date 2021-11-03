@@ -49,10 +49,15 @@
 ### Delete playlist
 * As a logged-in user, I expect to be able to delete a playlist by clicking the delete button on that playlists page?
 
+## Reviews(Albums)
+* As a logged-in user, I expect to be able to create, edit, or delete a review on an album.
+* I also expect to be able to give the album a rating out of 5 stars. 
+
 ## Search 
-* As a logged-in user, I expect to be able to search for a song, artist, or genre and see all related songs, artists, or albums?
+* As a logged-in user, I expect to be able to search for a song, artist, albums or genre and see all related songs, artists, or albums.
 
 ## Continuous Play with Navigating Site
 * As a logged-in user, I expect to be able to click the play button on a song and have that song play as I navigate to other areas of the application. 
   * Once that song is complete, I expect the next song in the queue to play automatically. 
   * I expect songs to continue playing until I pause it or leave the application.
+  * I expect to able to also control the volume of the song being played. 
