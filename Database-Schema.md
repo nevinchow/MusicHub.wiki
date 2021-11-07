@@ -35,6 +35,7 @@
 | artistId | int | not null |
 | name | varchar(255)  | not null, unique |
 | duration | int  |not null, unique   |
+| genre | varchar  |not null, unique   |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
