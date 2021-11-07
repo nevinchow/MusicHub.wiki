@@ -14,7 +14,6 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
-| songId | int  | not null, unique |
 | artistId | int  |not null, unique   |
 | reviewId | int  | not null |
 | title | varchar(255) | not null |
