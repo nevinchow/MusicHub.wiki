@@ -23,17 +23,25 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
+* one album has many songs
+* one album has many reviews
+* one album belongs to one artist
+
 
 ## `songs`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
-| name | varchar(255)  | not null, unique |
-| duration | int  |not null, unique   |
 | albumId| int | not null |
 | artistId | int | not null |
+| name | varchar(255)  | not null, unique |
+| duration | int  |not null, unique   |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
+* one song belongs to one album
+* one song belongs to one artist
+
 
 
 ## `playlists`
@@ -47,6 +55,8 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
+* one playlist belongs to one user
+
 
 
 ## `songs_playlists`
@@ -57,6 +67,9 @@
 | playlistId | varchar(255)  |not null, unique   |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
+
+* this joint table shows many to many relationship between songs and playlists
 
 
 ## `artists`
@@ -72,16 +85,19 @@
 | updated_at | timestamp | not null |
 
 
+
 ## `reviews`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
+| userId | int | not null |
 | albumId | int | not null, unique |
 | description | varchar(255)  |not null, unique   |
 | rating| int | not null |
-| userId | int | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+
+* one review belongs to one album
 
 
 
