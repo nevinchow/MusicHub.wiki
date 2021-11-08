@@ -15,7 +15,6 @@
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
 | artistId | int  |not null, unique   |
-| reviewId | int  | not null |
 | title | varchar(255) | not null |
 | genre | varchar(255) | not null |
 | imageURL | varchar(255) | not null |
@@ -91,6 +90,7 @@
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
 | userId | int | not null |
+| albumId | int | not null |
 | description | varchar(255)  |not null, unique   |
 | rating| int | not null |
 | created_at | timestamp | not null |
