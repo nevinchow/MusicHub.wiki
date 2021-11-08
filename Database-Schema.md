@@ -91,7 +91,6 @@
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
 | userId | int | not null |
-| albumId | int | not null, unique |
 | description | varchar(255)  |not null, unique   |
 | rating| int | not null |
 | created_at | timestamp | not null |
