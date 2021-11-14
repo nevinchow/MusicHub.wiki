@@ -20,7 +20,7 @@
     * Upon entering incorrect credentials, I expect an error to appear telling me that my username or password is incorrect. 
 
 ### Log Out 
-* As a logged-in user, I want to be able to log out through the click of a log-out button on the navigation bar. 
+* I want to be able to log out through the click of a log-out button on the navigation bar. 
   * Upon clicking the button, I expect to be redirected to the home page that an unregistered user would see. 
 
 ### Demo User 
@@ -28,14 +28,14 @@
 
 ## Songs 
 ### View song details
-* As a logged-in user, I expect to be able to listen to, search for, like? a song, and add it to a playlist, 
+* I would like to listen, search for a song, and add it to a playlist
 
 ### Browse songs of artists 
-* As a logged-in user, I expect to be able to search for a song by artist, and listen to, like?, and add it to a playlist.
+* As a logged-in user, I would like the ability to search for a song by artist, and listen to, and add it to a playlist.
 
 ## Playlists
 ### Create playlists 
-* As a logged-in user, I expect to be able to create a new playlist and add and delete songs from that playlist.
+* As a logged-in user, I want the ability to create a new playlist, add and delete songs from that playlist.
   * I also expect to be able to edit the name of my playlist.
 
 ### View playlist content
@@ -44,7 +44,7 @@
   * I also expect to be able to play the songs in that playlist.
 
 ### Edit playlist details/content
-* As a logged-in user, I expect to be able to edit the name of my playlist.
+* As a user, I expect to be able to edit the name of my playlist.
 
 ### Delete playlist
 * As a logged-in user, I expect to be able to delete a playlist by clicking the delete button on that playlists page?
@@ -54,7 +54,7 @@
 * I also expect to be able to give the album a rating out of 5 stars. 
 
 ## Search 
-* As a logged-in user, I expect to be able to search for a song, artist, albums or genre and see all related songs, artists, or albums.
+* I would like the ability to search for a song, artist, albums or genre and see all related songs, artists, or albums.
 
 ## Continuous Play with Navigating Site
 * As a logged-in user, I expect to be able to click the play button on a song and have that song play as I navigate to other areas of the application. 
