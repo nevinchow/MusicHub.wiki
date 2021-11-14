@@ -39,3 +39,18 @@ This route leads to a specific album page.
 ### Album page
 * `GET /album/:albumId` 
 
+## `/search`
+### Search bar
+
+## `/albums/:albumId/reviews
+### Album reviews page
+
+## `/playlists`
+### Playlist
+* `POST /playlists/add` 
+* `POST /playlists/:id/edit` 
+* `GET /playlists/:id` 
+
+
+
+
