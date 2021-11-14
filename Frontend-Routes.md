@@ -42,7 +42,7 @@ This route leads to a specific album page.
 ## `/search`
 ### Search bar
 
-## `/albums/:albumId/reviews
+## `/albums/:albumId/reviews`
 ### Album reviews page
 
 ## `/playlists`
