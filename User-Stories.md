@@ -54,7 +54,7 @@
 * I also expect to be able to give the album a rating out of 5 stars. 
 
 ## Search 
-* I would like the ability to search for a song, artist, albums or genre and see all related songs, artists, or albums.
+* I would like the ability to search for a song, artist, or albums and see all related songs, artists, or albums.
 
 ## Continuous Play with Navigating Site
 * As a logged-in user, I expect to be able to click the play button on a song and have that song play as I navigate to other areas of the application. 
