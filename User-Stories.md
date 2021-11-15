@@ -7,7 +7,7 @@
 
 ### Sign Up 
 * As an unregistered user, I want to be able to sign up for the website upon clicking the signup button/link. 
-  * When I'm on the `/signup` page:
+  * When I'm on the `/sign-up` page:
     * I would expect to enter my first name, last name, email, username, and password in a simple, clearly laid-out form. 
     * Upon successful completion of the form, I expect to be redirected to the application. 
     * Upon entering invalid or incomplete information for the form, I expect errors to be displayed, telling me what I need to correct. 
