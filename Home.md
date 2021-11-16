@@ -54,7 +54,7 @@ Playlist
 2. Playlist CRUD
 3. Search
 4. Reviews CRUD
-5. Audio Player with Continuous Play while Navigating Site
+5. Audio Player with continuous play while navigating Site
 
 # [User Stories](https://github.com/nevinchow/SpotifyProject/wiki/User-Stories)
 * Users
@@ -73,4 +73,4 @@ Playlist
 * Delete playlist
 * Reviews(Albums)
 * Search
-* Music Player with Continuous Play while Navigating Site
+* Music Player with continuous play while navigating Site
