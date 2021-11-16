@@ -1,4 +1,4 @@
-# Welcome to the Music Hub site Wiki!
+# Welcome to the Music Hub Site Wiki!
 
 Please use the right sidebar to navigate to all documentation contents. A summary of topics is listed below
 
