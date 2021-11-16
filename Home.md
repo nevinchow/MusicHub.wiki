@@ -1,16 +1,16 @@
 Welcome to the Music Hub Project wiki!
 
-Please use the right sidebar to navigate to all documentation
+Please use the right sidebar to navigate to all documentation contents. A summary of topics is listed below
 
-# Backend Routes
-API-Routes
-User
-Songs
-Albums
-Artists
-Playlists
+# [Backend Routes](https://github.com/nevinchow/SpotifyProject/wiki/Backend-Routes)
+* API-Routes
+* User
+* Songs
+* Albums
+* Artists
+* Playlists
 
-# Database Schema
+# [Database Schema](https://github.com/nevinchow/SpotifyProject/wiki/Database-Schema)
 * users
 * albums
 * songs
@@ -19,36 +19,43 @@ Playlists
 * artists
 * reviews
 
-# Frontend Routes
+# [Frontend Routes](https://github.com/nevinchow/SpotifyProject/wiki/Frontend-Routes)
 User-facing routes
-/
-Landing page
-/login
+
+* /Landing page
 Login page
-/sign-up
+* /login
+
 Signup page
-/main
+* /sign-up
 
 # Main page
-/artist
-Artist page
-/album
-Album page
-/search
-Search bar
-/albums/:albumId/reviews
-Album reviews page
-/playlists
-Playlist
+* /main
 
-# MVP List
+Artist page
+* /artist
+
+Album page
+* /album
+
+Search bar
+* /search
+
+Album reviews page
+* /albums/:albumId/reviews
+
+Playlist
+* /playlists
+
+
+# [MVP List](https://github.com/nevinchow/SpotifyProject/wiki/MVP-List)
 1. Songs
 2. Playlist CRUD
 3. Search
-4. Reviews
+4. Reviews CRUD
 5. Continuous Play with Navigating Site
 
-# User Stories
+# [User Stories](https://github.com/nevinchow/SpotifyProject/wiki/User-Stories)
 * Users
 * Home page
 * Sign Up
@@ -65,4 +72,4 @@ Playlist
 * Delete playlist
 * Reviews(Albums)
 * Search
-* Continuous Play with Navigating Site
+* Music Player with Continuous Play while Navigating Site
